@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Budget Toy Box Picks | Desk Toys, Fidget Finds & Cute Gifts</title>
+    <meta
+      name="description"
+      content="Budget Toy Box Picks curates affordable desk toys, fidget finds, sensory toys, and cute gifts with external platform checkout links."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1117'/%3E%3Cpath d='M15 18h16c7 0 12 4 12 10 0 4-2 7-6 9 5 2 8 6 8 11 0 7-6 12-15 12H15V18zm11 9v7h4c3 0 5-1 5-4s-2-3-5-3h-4zm0 16v8h5c4 0 6-1 6-4s-2-4-6-4h-5z' fill='%23fff'/%3E%3Ccircle cx='49' cy='15' r='7' fill='%23ff3f6c'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css?v=budget-toy-box-4" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Budget Toy Box Picks home">
+          <span class="brand-mark" aria-hidden="true">B</span>
+          <span>Budget Toy Box</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#featured">Featured</a>
+          <a href="#catalog">Catalog</a>
+          <a href="#about">About</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-cta" href="#catalog">Browse Finds</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="home-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Desk toys, fidget finds, cute gifts</p>
+          <h1 id="home-title">Affordable little toys that make desks more fun.</h1>
+          <p class="hero-lead">
+            Browse keyboard fidgets, sensory stones, squishy desk toys, and low-cost giftable picks
+            selected for quick scrolling, easy gifting, and everyday fun.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#featured">Shop Top Picks</a>
+            <a class="button secondary" href="#catalog">Browse All Finds</a>
+          </div>
+          <ul class="trust-list" aria-label="Site highlights">
+            <li>Desk-friendly toys</li>
+            <li>Low-cost gift ideas</li>
+            <li>Fidget and sensory picks</li>
+            <li>Buy on TikTok Shop</li>
+            <li>No cart or account needed here</li>
+          </ul>
+          <p class="home-contact-note">
+            Need help or want to collaborate?
+            <a href="mailto:18848569848@163.com">Contact us at 18848569848@163.com</a>
+          </p>
+        </div>
+
+        <aside class="hero-showcase" aria-label="Budget Toy Box product preview">
+          <div class="showcase-top">
+            <span class="live-dot"></span>
+            <span>Top fidget picks right now</span>
+          </div>
+          <div class="store-proof" aria-label="Store proof">
+            <div class="store-avatar" aria-hidden="true">B</div>
+            <div>
+              <strong>Budget Toy Box Official Store</strong>
+              <span>Affordable desk toys, fidget finds, and cute gifts</span>
+            </div>
+          </div>
+          <div class="showcase-main" id="heroSpotlight"></div>
+          <div class="showcase-row" id="heroFeatured"></div>
+          <div class="showcase-metrics" aria-label="Shop highlights">
+            <span>Desk toys</span>
+            <span>Cute gifts</span>
+            <span>Sensory finds</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="trust-strip" aria-label="Why shoppers browse this site">
+        <article>
+          <span>01</span>
+          <h2>Curated small joys</h2>
+          <p>Small toys and desk-friendly finds picked for quick browsing and everyday fun.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>Fresh low-cost picks</h2>
+          <p>Affordable products can be added or swapped as better TikTok finds appear.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2>Easy to gift</h2>
+          <p>Browse fidget toys, sensory sets, keychains, and playful gifts without digging.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h2>Platform checkout</h2>
+          <p>When you find something you like, the buy button opens the original product page.</p>
+        </article>
+      </section>
+
+      <section class="section featured-section" id="featured" aria-labelledby="featured-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Featured picks</p>
+            <h2 id="featured-title">Fidget finds worth a closer look</h2>
+          </div>
+          <p>
+            Start with desk toys, sensory textures, and cute low-cost gifts that are easy to understand fast.
+          </p>
+        </div>
+        <div class="product-grid featured-grid" id="featuredProducts"></div>
+      </section>
+
+      <section class="section section-band" aria-labelledby="categories-title">
+        <div class="section-heading compact-heading">
+          <p class="eyebrow">Shop by mood</p>
+          <h2 id="categories-title">Find the kind of fun you want</h2>
+        </div>
+        <div class="category-entry-grid" id="homeCategoryLinks"></div>
+      </section>
+
+      <section class="section catalog-section" id="catalog" aria-labelledby="catalog-title">
+        <div class="catalog-panel">
+          <div class="catalog-top">
+            <div>
+              <p class="eyebrow">Catalog</p>
+              <h2 id="catalog-title">Browse all product finds</h2>
+              <p>
+                Search desk toys, fidget finds, sensory picks, and cute gifts. Every buy button opens
+                the original platform product page.
+              </p>
+            </div>
+            <div class="search-wrap">
+              <label for="productSearch">Search products</label>
+              <div class="search-box">
+                <span aria-hidden="true">Search</span>
+                <input id="productSearch" type="search" placeholder="Try keyboard, sensory, gift..." />
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-row" id="categoryFilters" aria-label="Filter by category"></div>
+          <p class="result-count" id="productCount"></p>
+          <div class="product-grid catalog-grid" id="catalogProducts"></div>
+          <div class="empty-state hidden" id="emptyState">
+            <h3>No matching products yet</h3>
+            <p>Clear filters or try another keyword. This catalog is designed for regular updates.</p>
+            <button class="button secondary" id="clearFilters" type="button">Clear Filters</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">A curated product guide for Budget Toy Box traffic.</h2>
+          <p>
+            This site collects playful products from our content and product testing workflow:
+            keyboard fidgets, sensory stones, squishy desk toys, keychain gifts, and other affordable
+            finds that work well for TikTok-style discovery.
+          </p>
+          <p>
+            It is not a traditional online store. We do not manage carts, payments, accounts,
+            inventory, shipping, or order tracking here. The job of this site is to help visitors
+            understand the product, then send them to the linked platform listing.
+          </p>
+        </div>
+        <div class="process-list" aria-label="Operating model">
+          <div>
+            <span>Step 1</span>
+            <strong>Test with short videos</strong>
+            <p>Find products that get attention through TikTok clips, shop posts, and creator content.</p>
+          </div>
+          <div>
+            <span>Step 2</span>
+            <strong>Keep winning finds organized</strong>
+            <p>Add or replace products in <code>products.js</code> without building a complex backend.</p>
+          </div>
+          <div>
+            <span>Step 3</span>
+            <strong>Guide shoppers to the platform</strong>
+            <p>Visitors click Buy Now and complete checkout on the external product listing.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faq-title">Before you buy</h2>
+          </div>
+          <p>Simple answers for visitors arriving from TikTok, Reels, Shorts, or social posts.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Can I buy directly on this website?</summary>
+            <p>No. This site is a product guide. The Buy Now button opens the external platform listing.</p>
+          </details>
+          <details>
+            <summary>Do you handle shipping or order tracking here?</summary>
+            <p>No. Shipping, payment, returns, and order updates are handled by the platform seller.</p>
+          </details>
+          <details>
+            <summary>How often does the catalog change?</summary>
+            <p>Products can be updated whenever new content tests, seasonal trends, or better listings appear.</p>
+          </details>
+          <details>
+            <summary>Why are these products selected?</summary>
+            <p>We focus on affordable, visual, giftable items that are easy to understand from quick videos.</p>
+          </details>
+          <details>
+            <summary>How can I contact you?</summary>
+            <p>For product questions, collaboration, or general inquiries, email us at 18848569848@163.com.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Have a question about a product, collaboration, or general inquiry?</h2>
+          <p>Reach us at:</p>
+          <p class="contact-email-text">18848569848@163.com</p>
+          <p>We usually reply within 1–2 business days.</p>
+        </div>
+        <a class="contact-link" href="mailto:18848569848@163.com">Email Us</a>
+      </section>
+    </main>
+
+    <dialog class="product-dialog" id="productDialog" aria-labelledby="dialogTitle">
+      <div class="dialog-shell">
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="Close product details">Close</button>
+        <div id="productDetails"></div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Budget Toy Box Picks. Curated product guide with external platform checkout links.</p>
+      <p>Questions or collaboration? <a href="mailto:18848569848@163.com">18848569848@163.com</a></p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="products.js?v=budget-toy-box-4"></script>
+    <script src="app.js?v=budget-toy-box-4"></script>
+  </body>
+</html>

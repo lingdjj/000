@@ -1,0 +1,52 @@
+{
+  "draft_name": "stress_toy_test_v01",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "caption": {
+    "style": {
+      "size": 8.0,
+      "color": [1.0, 1.0, 1.0],
+      "align": 1,
+      "auto_wrapping": true,
+      "max_line_width": 0.78
+    },
+    "clip_settings": {
+      "transform_y": -0.72
+    }
+  },
+  "clips": [
+    {
+      "path": "../../raw/real/product_squeeze_01.mp4",
+      "duration": "3s",
+      "caption": "This tiny desk toy is too satisfying."
+    },
+    {
+      "path": "../../raw/real/product_rebound_01.mp4",
+      "duration": "3s",
+      "caption": "Soft squeeze, slow rebound."
+    },
+    {
+      "path": "../../raw/real/product_desk_01.mp4",
+      "duration": "3s",
+      "caption": "Keep one near your keyboard."
+    },
+    {
+      "path": "../../raw/real/product_packaging_01.mp4",
+      "duration": "3s",
+      "caption": "Tap the cart for colors."
+    }
+  ],
+  "audio": [
+    {
+      "path": "../../raw/audio/background_loop.mp3",
+      "start": "0s",
+      "duration": "12s",
+      "volume": 0.35,
+      "fade_in": "0.5s",
+      "fade_out": "0.5s"
+    }
+  ]
+}
